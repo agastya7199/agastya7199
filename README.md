@@ -1,7 +1,7 @@
 # 💫 About Me:
 Full-stack engineer focused on modern web applications using React, TypeScript, and NodeJS.
 
-3+ years building enterprise systems at Deloitte and HCL. M.S. Information Systems (GPA 3.9), Central Michigan University.
+3+ years building enterprise systems at Deloitte. M.S. Information Systems (GPA 3.9), Central Michigan University.
 
 Currently contributing to iCredentialing (React, Django, PostgreSQL).
 
